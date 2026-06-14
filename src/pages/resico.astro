@@ -1,0 +1,88 @@
+---
+import Layout from '../layouts/Layout.astro';
+const whatsapp = '5215586879082';
+---
+
+<Layout
+  title="Contabilidad RESICO | SinConta — Declaraciones desde $350/mes"
+  description="Servicio de contabilidad especializado en RESICO. Declaraciones mensuales, facturación CFDI, y asesoría fiscal por WhatsApp. Solo $350/mes."
+  canonical="/resico"
+>
+
+<section class="py-16 md:py-24 bg-gradient-to-b from-surface to-white">
+  <div class="max-w-4xl mx-auto px-4">
+    <p class="text-teal font-semibold text-sm uppercase tracking-wide mb-3">Servicio especializado</p>
+    <h1 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-navy leading-tight">
+      Contabilidad para<br><span class="text-teal">RESICO</span>
+    </h1>
+    <p class="mt-4 text-lg text-text-muted max-w-2xl">
+      El Régimen Simplificado de Confianza te permite pagar entre 1% y 2.5% de ISR. Pero necesitas cumplir con tus declaraciones cada mes o el SAT te saca. Nosotros nos encargamos.
+    </p>
+    <div class="mt-6 flex flex-col sm:flex-row gap-3">
+      <a href="/registro" class="inline-flex items-center justify-center px-6 py-3.5 bg-teal text-white font-bold rounded-lg hover:bg-teal-dark transition-colors">
+        Contratar por $350/mes
+      </a>
+      <a href={`https://wa.me/${whatsapp}?text=${encodeURIComponent('Hola, me interesa el servicio de contabilidad para RESICO')}`} class="inline-flex items-center justify-center px-6 py-3.5 border border-navy/20 text-navy font-semibold rounded-lg hover:bg-surface transition-colors">
+        Preguntar por WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="py-16">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-2xl font-bold text-navy">¿Qué incluye nuestro servicio RESICO?</h2>
+    <div class="mt-8 grid md:grid-cols-2 gap-4">
+      {[
+        { t: 'Declaraciones mensuales', d: 'Presentamos tu ISR e IVA cada mes antes de la fecha límite.' },
+        { t: 'Declaración anual', d: 'Incluida sin costo adicional. Te avisamos con anticipación.' },
+        { t: 'Facturación CFDI 4.0', d: 'Emite facturas ilimitadas desde nuestro sistema.' },
+        { t: 'Optimización de deducciones', d: 'Nuestro sistema detecta gastos deducibles que no sabías que tenías.' },
+        { t: 'Asesoría por WhatsApp', d: 'Habla directamente con tu contador cuando tengas dudas.' },
+        { t: 'Alertas de vencimiento', d: 'Nunca más multas por olvidar una fecha.' },
+      ].map(item => (
+        <div class="flex gap-3 p-4 rounded-lg bg-surface border border-border">
+          <span class="text-teal mt-0.5">✓</span>
+          <div>
+            <h3 class="font-bold text-navy text-sm">{item.t}</h3>
+            <p class="mt-1 text-xs text-text-muted">{item.d}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="py-16 bg-surface">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-2xl font-bold text-navy">Preguntas frecuentes sobre RESICO</h2>
+    <div class="mt-8 space-y-4">
+      {[
+        { q: '¿Quién puede estar en RESICO?', a: 'Personas físicas con ingresos anuales menores a $3.5 millones de pesos, sin ser socios o accionistas de personas morales.' },
+        { q: '¿Cuánto pago de impuestos en RESICO?', a: 'Entre 1% y 2.5% de ISR dependiendo de tus ingresos. Es el régimen con la tasa más baja disponible en México.' },
+        { q: '¿Qué pasa si no declaro a tiempo?', a: 'El SAT puede sacarte de RESICO y pasarte a régimen general, donde pagarías hasta 35% de ISR. Nosotros nos aseguramos de que eso no pase.' },
+        { q: '¿Puedo cambiarme a RESICO si estoy en otro régimen?', a: 'Sí, siempre y cuando cumplas con los requisitos. Nosotros te ayudamos con el trámite completo.' },
+      ].map(item => (
+        <details class="group bg-white rounded-xl border border-border p-5">
+          <summary class="font-bold text-navy cursor-pointer flex justify-between items-center">
+            {item.q}
+            <span class="text-teal group-open:rotate-45 transition-transform text-xl">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-text-muted">{item.a}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="py-16 bg-navy text-white text-center">
+  <div class="max-w-2xl mx-auto px-4">
+    <h2 class="text-3xl font-extrabold">¿Estás en RESICO? Nosotros te llevamos la contabilidad.</h2>
+    <p class="mt-4 text-white/60">$350/mes · Todo incluido · Sin contratos</p>
+    <a href="/registro" class="mt-8 inline-flex items-center justify-center px-8 py-4 bg-teal text-white font-bold rounded-lg hover:bg-teal-dark transition-colors text-lg">
+      Empieza tu diagnóstico gratis
+    </a>
+  </div>
+</section>
+
+</Layout>
