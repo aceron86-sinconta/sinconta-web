@@ -1,0 +1,123 @@
+---
+import Layout from '../layouts/Layout.astro';
+const whatsapp = '5215586879082';
+---
+
+<Layout
+  title="Contabilidad para Uber, Didi y Mercado Libre | SinConta"
+  description="¿Conduces en Uber, Didi, Cabify o vendes en Mercado Libre? Las plataformas ya reportan tus ingresos al SAT. Necesitas un contador que entienda las retenciones."
+  canonical="/plataformas-digitales"
+>
+
+<section class="py-16 md:py-24 bg-gradient-to-b from-surface to-white">
+  <div class="max-w-4xl mx-auto px-4">
+    <p class="text-teal font-semibold text-sm uppercase tracking-wide mb-3">Plataformas digitales</p>
+    <h1 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-navy leading-tight">
+      ¿Uber, Didi o<br><span class="text-teal">Mercado Libre?</span>
+    </h1>
+    <p class="mt-4 text-lg text-text-muted max-w-2xl">
+      Las plataformas ya le reportan tus ingresos al SAT. Cada viaje, cada venta — el SAT lo sabe. Si no estás declarando, es cuestión de tiempo para que te llegue una carta invitación. Nosotros te ponemos al corriente.
+    </p>
+    <div class="mt-6 flex flex-col sm:flex-row gap-3">
+      <a href="/registro" class="inline-flex items-center justify-center px-6 py-3.5 bg-teal text-white font-bold rounded-lg hover:bg-teal-dark transition-colors">
+        Contratar por $350/mes
+      </a>
+      <a href={`https://wa.me/${whatsapp}?text=${encodeURIComponent('Hola, soy conductor/vendedor en plataformas digitales y necesito ayuda con mis impuestos')}`} class="inline-flex items-center justify-center px-6 py-3.5 border border-navy/20 text-navy font-semibold rounded-lg hover:bg-surface transition-colors">
+        Preguntar por WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="py-16">
+  <div class="max-w-4xl mx-auto px-4">
+    <div class="bg-warning/10 border border-warning/30 rounded-xl p-6">
+      <h2 class="text-lg font-bold text-navy flex items-center gap-2">
+        <span class="text-warning">⚠️</span> Lo que muchos no saben
+      </h2>
+      <p class="mt-2 text-sm text-text-muted">
+        Desde 2020, plataformas como Uber, Didi, Cabify, InDrive, Rappi, Mercado Libre y Amazon están obligadas a <strong class="text-navy">retener ISR e IVA</strong> de tus ingresos y reportarlos al SAT. Esto significa que <strong class="text-navy">el SAT ya tiene registro de cuánto ganas</strong>, aunque tú no declares. No declarar no es "pasar desapercibido" — es acumular un problema.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="py-16 bg-surface">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-2xl font-bold text-navy">¿En qué plataforma trabajas?</h2>
+    <div class="mt-8 grid md:grid-cols-2 gap-4">
+      {[
+        { t: 'Uber / Didi / Cabify / InDrive', d: 'Conductores de transporte de pasajeros. Las plataformas retienen entre 3% y 8% de ISR y 8% de IVA. Nosotros verificamos que las retenciones sean correctas y presentamos tus declaraciones.' },
+        { t: 'Uber Eats / Rappi / Didi Food', d: 'Repartidores de alimentos y productos. Mismas obligaciones fiscales que los conductores. Muchos repartidores no saben que deben declarar.' },
+        { t: 'Mercado Libre / Amazon', d: 'Vendedores en marketplace. Las plataformas retienen impuestos sobre tus ventas. Si facturas más de $300,000 al año, las retenciones cambian.' },
+        { t: 'Airbnb / Booking', d: 'Anfitriones de hospedaje. La plataforma retiene ISR e IVA de tus ingresos por rentas temporales.' },
+      ].map(item => (
+        <div class="flex gap-3 p-4 rounded-lg bg-white border border-border">
+          <span class="text-teal mt-0.5">✓</span>
+          <div>
+            <h3 class="font-bold text-navy text-sm">{item.t}</h3>
+            <p class="mt-1 text-xs text-text-muted">{item.d}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="py-16">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-2xl font-bold text-navy">¿Qué hacemos por ti?</h2>
+    <div class="mt-8 grid md:grid-cols-2 gap-4">
+      {[
+        { t: 'Alta en el régimen correcto', d: 'Te damos de alta en el régimen de plataformas digitales si aún no lo estás.' },
+        { t: 'Declaraciones mensuales', d: 'Presentamos tus declaraciones de ISR e IVA considerando las retenciones que ya te hizo la plataforma.' },
+        { t: 'Declaración anual', d: 'Incluida sin costo extra. Calculamos si tienes saldo a favor por las retenciones.' },
+        { t: 'Verificación de retenciones', d: 'Cruzamos lo que la plataforma te retuvo vs lo que reportó al SAT. Muchas veces hay diferencias.' },
+        { t: 'Deducciones', d: 'Gasolina, mantenimiento del auto, celular, datos — te decimos qué puedes deducir y qué no.' },
+        { t: 'Asesoría por WhatsApp', d: 'Dudas sobre facturación, retenciones o cualquier tema fiscal. Respuesta en el día.' },
+      ].map(item => (
+        <div class="flex gap-3 p-4 rounded-lg bg-surface border border-border">
+          <span class="text-teal mt-0.5">✓</span>
+          <div>
+            <h3 class="font-bold text-navy text-sm">{item.t}</h3>
+            <p class="mt-1 text-xs text-text-muted">{item.d}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="py-16 bg-surface">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-2xl font-bold text-navy">Preguntas frecuentes</h2>
+    <div class="mt-8 space-y-4">
+      {[
+        { q: '¿Tengo que declarar si Uber ya me retiene impuestos?', a: 'Sí. Las retenciones son pagos provisionales, pero tú sigues obligado a presentar tu declaración mensual y anual. Si no lo haces, el SAT puede multarte o sacarte de RESICO.' },
+        { q: '¿Me pueden regresar dinero de las retenciones?', a: 'Sí. Si las retenciones que te hicieron fueron mayores a lo que debías pagar, puedes tener saldo a favor en tu declaración anual. Nosotros lo calculamos.' },
+        { q: '¿Qué pasa si nunca he declarado?', a: 'Puedes regularizarte. Presentamos las declaraciones atrasadas y buscamos reducir o evitar multas. Mientras más pronto, mejor.' },
+        { q: '¿Puedo deducir la gasolina y el mantenimiento del auto?', a: 'Sí, siempre y cuando tengas la factura (CFDI) a tu nombre. También puedes deducir el celular, datos móviles y otros gastos relacionados con tu actividad.' },
+      ].map(item => (
+        <details class="group bg-white rounded-xl border border-border p-5">
+          <summary class="font-bold text-navy cursor-pointer flex justify-between items-center">
+            {item.q}
+            <span class="text-teal group-open:rotate-45 transition-transform text-xl">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-text-muted">{item.a}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="py-16 bg-navy text-white text-center">
+  <div class="max-w-2xl mx-auto px-4">
+    <h2 class="text-3xl font-extrabold">El SAT ya sabe cuánto ganas. ¿Tú ya estás declarando?</h2>
+    <p class="mt-4 text-white/60">$350/mes · Todo incluido · Sin contratos</p>
+    <a href="/registro" class="mt-8 inline-flex items-center justify-center px-8 py-4 bg-teal text-white font-bold rounded-lg hover:bg-teal-dark transition-colors text-lg">
+      Empieza tu diagnóstico gratis
+    </a>
+  </div>
+</section>
+
+</Layout>

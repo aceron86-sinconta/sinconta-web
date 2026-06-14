@@ -1,0 +1,166 @@
+---
+import Layout from '../layouts/Layout.astro';
+const whatsapp = '5215586879082';
+---
+
+<Layout
+  title="Contabilidad Actividad Empresarial | SinConta — Negocios que facturan más de $3.5M"
+  description="Servicio de contabilidad para régimen de Actividad Empresarial. Ideal si facturas más de $3.5M o tienes empleados. Declaraciones, nómina y asesoría fiscal."
+  canonical="/actividad-empresarial"
+>
+
+<section class="py-16 md:py-24 bg-gradient-to-b from-surface to-white">
+  <div class="max-w-4xl mx-auto px-4">
+    <p class="text-teal font-semibold text-sm uppercase tracking-wide mb-3">Para negocios en crecimiento</p>
+    <h1 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-navy leading-tight">
+      Contabilidad para<br><span class="text-teal">Actividad Empresarial</span>
+    </h1>
+    <p class="mt-4 text-lg text-text-muted max-w-2xl">
+      Tu negocio ya rebasó los límites de RESICO o tienes empleados. Necesitas un régimen que te permita deducir gastos, llevar contabilidad formal y cumplir con todas tus obligaciones. Nosotros te respaldamos.
+    </p>
+    <div class="mt-6 flex flex-col sm:flex-row gap-3">
+      <a href={`https://wa.me/${whatsapp}?text=${encodeURIComponent('Hola, estoy en Actividad Empresarial y necesito servicio de contabilidad')}`} class="inline-flex items-center justify-center px-6 py-3.5 bg-teal text-white font-bold rounded-lg hover:bg-teal-dark transition-colors">
+        Cotizar por WhatsApp
+      </a>
+      <a href="/registro" class="inline-flex items-center justify-center px-6 py-3.5 border border-navy/20 text-navy font-semibold rounded-lg hover:bg-surface transition-colors">
+        Solicitar diagnóstico gratis
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="py-16">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-2xl font-bold text-navy">¿Cuándo necesitas Actividad Empresarial?</h2>
+    <div class="mt-8 grid md:grid-cols-2 gap-4">
+      {[
+        { t: 'Facturas más de $3.5 millones al año', d: 'RESICO tiene un límite de ingresos de $3.5M anuales. Si lo rebasas, el SAT te cambia automáticamente a régimen general.' },
+        { t: 'Tienes empleados', d: 'Si contratas personal con nómina, el régimen de Actividad Empresarial es el adecuado para manejar las obligaciones patronales.' },
+        { t: 'Eres socio de una persona moral', d: 'RESICO no permite que seas socio o accionista de una empresa. En Actividad Empresarial no hay esa restricción.' },
+        { t: 'Tienes gastos altos que deducir', d: 'A diferencia de RESICO (donde no puedes deducir), aquí puedes restar gastos de operación para pagar menos impuestos.' },
+      ].map(item => (
+        <div class="flex gap-3 p-4 rounded-lg bg-surface border border-border">
+          <span class="text-teal mt-0.5">→</span>
+          <div>
+            <h3 class="font-bold text-navy text-sm">{item.t}</h3>
+            <p class="mt-1 text-xs text-text-muted">{item.d}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="py-16 bg-surface">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-2xl font-bold text-navy">RESICO vs Actividad Empresarial</h2>
+    <div class="mt-8 overflow-x-auto">
+      <table class="w-full text-sm border-collapse">
+        <thead>
+          <tr class="border-b-2 border-navy/10">
+            <th class="text-left py-3 pr-4 font-bold text-navy">Característica</th>
+            <th class="text-center py-3 px-4 font-bold text-navy">RESICO</th>
+            <th class="text-center py-3 pl-4 font-bold text-navy">Act. Empresarial</th>
+          </tr>
+        </thead>
+        <tbody class="text-text-muted">
+          <tr class="border-b border-border">
+            <td class="py-3 pr-4">Tasa de ISR</td>
+            <td class="text-center py-3 px-4">1% — 2.5%</td>
+            <td class="text-center py-3 pl-4">Hasta 35%</td>
+          </tr>
+          <tr class="border-b border-border">
+            <td class="py-3 pr-4">Deducciones</td>
+            <td class="text-center py-3 px-4">❌ No</td>
+            <td class="text-center py-3 pl-4">✅ Sí</td>
+          </tr>
+          <tr class="border-b border-border">
+            <td class="py-3 pr-4">Límite de ingresos</td>
+            <td class="text-center py-3 px-4">$3.5M/año</td>
+            <td class="text-center py-3 pl-4">Sin límite</td>
+          </tr>
+          <tr class="border-b border-border">
+            <td class="py-3 pr-4">Empleados</td>
+            <td class="text-center py-3 px-4">❌ No</td>
+            <td class="text-center py-3 pl-4">✅ Sí</td>
+          </tr>
+          <tr class="border-b border-border">
+            <td class="py-3 pr-4">Ser socio de empresa</td>
+            <td class="text-center py-3 px-4">❌ No</td>
+            <td class="text-center py-3 pl-4">✅ Sí</td>
+          </tr>
+          <tr class="border-b border-border">
+            <td class="py-3 pr-4">Contabilidad electrónica</td>
+            <td class="text-center py-3 px-4">❌ No</td>
+            <td class="text-center py-3 pl-4">✅ Obligatoria</td>
+          </tr>
+          <tr>
+            <td class="py-3 pr-4">Complejidad</td>
+            <td class="text-center py-3 px-4">Baja</td>
+            <td class="text-center py-3 pl-4">Media-Alta</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="py-16">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-2xl font-bold text-navy">¿Qué incluye nuestro servicio?</h2>
+    <div class="mt-8 grid md:grid-cols-2 gap-4">
+      {[
+        { t: 'Declaraciones mensuales', d: 'ISR, IVA y retenciones. Presentadas cada mes sin que tengas que hacer nada.' },
+        { t: 'Declaración anual', d: 'Incluida. Optimizamos deducciones para que pagues lo justo.' },
+        { t: 'Contabilidad electrónica', d: 'Catálogo de cuentas y balanza de comprobación enviados al SAT.' },
+        { t: 'DIOT', d: 'Declaración Informativa de Operaciones con Terceros, cada mes.' },
+        { t: 'Nómina (si aplica)', d: 'Cálculo, timbrado CFDI y cumplimiento ante IMSS e INFONAVIT.' },
+        { t: 'Optimización de deducciones', d: 'Identificamos gastos deducibles que estás dejando pasar.' },
+        { t: 'Facturación CFDI 4.0', d: 'Emite facturas ilimitadas desde nuestro sistema.' },
+        { t: 'Asesoría por WhatsApp', d: 'Contador real, disponible por WhatsApp en horario extendido.' },
+      ].map(item => (
+        <div class="flex gap-3 p-4 rounded-lg bg-surface border border-border">
+          <span class="text-teal mt-0.5">✓</span>
+          <div>
+            <h3 class="font-bold text-navy text-sm">{item.t}</h3>
+            <p class="mt-1 text-xs text-text-muted">{item.d}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="py-16 bg-surface">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-2xl font-bold text-navy">Preguntas frecuentes — Actividad Empresarial</h2>
+    <div class="mt-8 space-y-4">
+      {[
+        { q: '¿Cuánto cuesta el servicio?', a: 'El precio depende del volumen de operaciones y si tienes empleados. Cotizamos según tu caso. Contáctanos por WhatsApp para una cotización personalizada.' },
+        { q: '¿Me conviene más RESICO o Actividad Empresarial?', a: 'Si facturas menos de $3.5M al año, no tienes empleados y tus gastos son bajos, RESICO es mejor por la tasa baja de ISR. Si tienes gastos altos deducibles o empleados, Actividad Empresarial puede ser más conveniente.' },
+        { q: '¿Puedo regresar a RESICO si bajo mis ingresos?', a: 'Sí, siempre que cumplas los requisitos de RESICO. Nosotros evaluamos si te conviene y hacemos el trámite de cambio.' },
+        { q: '¿Qué pasa si el SAT me sacó de RESICO?', a: 'Si rebasaste el límite de ingresos o incumpliste algún requisito, el SAT te mueve a régimen general. Nosotros te ayudamos a hacer la transición ordenada y a aprovechar las deducciones disponibles.' },
+      ].map(item => (
+        <details class="group bg-white rounded-xl border border-border p-5">
+          <summary class="font-bold text-navy cursor-pointer flex justify-between items-center">
+            {item.q}
+            <span class="text-teal group-open:rotate-45 transition-transform text-xl">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-text-muted">{item.a}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="py-16 bg-navy text-white text-center">
+  <div class="max-w-2xl mx-auto px-4">
+    <h2 class="text-3xl font-extrabold">Tu negocio creció. Tu contador también debe hacerlo.</h2>
+    <p class="mt-4 text-white/60">Cotización personalizada · Sin contratos · Asesoría incluida</p>
+    <a href={`https://wa.me/${whatsapp}?text=${encodeURIComponent('Hola, estoy en Actividad Empresarial y quiero cotizar su servicio de contabilidad')}`} class="mt-8 inline-flex items-center justify-center px-8 py-4 bg-teal text-white font-bold rounded-lg hover:bg-teal-dark transition-colors text-lg">
+      Cotizar por WhatsApp
+    </a>
+  </div>
+</section>
+
+</Layout>

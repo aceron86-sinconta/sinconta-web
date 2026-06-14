@@ -1,0 +1,171 @@
+---
+import Layout from '../layouts/Layout.astro';
+const whatsapp = '5215586879082';
+---
+
+<Layout
+  title="Contabilidad para Freelancers | SinConta — Diseñadores, Programadores, Consultores"
+  description="Contabilidad para freelancers en México: RESICO vs Honorarios, deducciones, facturación CFDI. Desde $350/mes con asesoría por WhatsApp."
+  canonical="/freelancers"
+>
+
+<section class="py-16 md:py-24 bg-gradient-to-b from-surface to-white">
+  <div class="max-w-4xl mx-auto px-4">
+    <p class="text-teal font-semibold text-sm uppercase tracking-wide mb-3">Para independientes</p>
+    <h1 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-navy leading-tight">
+      Contabilidad para<br><span class="text-teal">Freelancers</span>
+    </h1>
+    <p class="mt-4 text-lg text-text-muted max-w-2xl">
+      Diseñas, programas, consultas o creas contenido. Lo último que quieres es perder tiempo con impuestos. Nosotros nos encargamos de tu contabilidad para que tú te concentres en tus clientes.
+    </p>
+    <div class="mt-6 flex flex-col sm:flex-row gap-3">
+      <a href="/registro" class="inline-flex items-center justify-center px-6 py-3.5 bg-teal text-white font-bold rounded-lg hover:bg-teal-dark transition-colors">
+        Contratar por $350/mes
+      </a>
+      <a href={`https://wa.me/${whatsapp}?text=${encodeURIComponent('Hola, soy freelancer y necesito ayuda con mi contabilidad')}`} class="inline-flex items-center justify-center px-6 py-3.5 border border-navy/20 text-navy font-semibold rounded-lg hover:bg-surface transition-colors">
+        Preguntar por WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="py-16">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-2xl font-bold text-navy">¿A qué te dedicas?</h2>
+    <p class="mt-2 text-text-muted">Atendemos a todo tipo de freelancers y profesionistas independientes:</p>
+    <div class="mt-8 grid grid-cols-2 md:grid-cols-3 gap-3">
+      {[
+        'Diseñadores gráficos',
+        'Programadores y developers',
+        'Consultores',
+        'Community managers',
+        'Creadores de contenido',
+        'Fotógrafos y videógrafos',
+        'Traductores',
+        'Coaches y terapeutas',
+        'Arquitectos e ingenieros',
+      ].map(item => (
+        <div class="flex items-center gap-2 p-3 rounded-lg bg-surface border border-border">
+          <span class="text-teal text-sm">✓</span>
+          <span class="text-sm text-navy font-medium">{item}</span>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="py-16 bg-surface">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-2xl font-bold text-navy">RESICO vs Honorarios — ¿Cuál te conviene?</h2>
+    <p class="mt-2 text-text-muted">Como freelancer puedes estar en dos regímenes. Aquí la diferencia:</p>
+    <div class="mt-8 grid md:grid-cols-2 gap-6">
+      <div class="bg-white rounded-xl border-2 border-teal p-6">
+        <div class="flex items-center gap-2">
+          <h3 class="text-lg font-bold text-navy">RESICO</h3>
+          <span class="text-xs bg-teal/10 text-teal font-bold px-2 py-0.5 rounded-full">Recomendado</span>
+        </div>
+        <ul class="mt-4 space-y-2 text-sm text-text-muted">
+          <li class="flex gap-2"><span class="text-teal">✓</span> ISR del 1% al 2.5%</li>
+          <li class="flex gap-2"><span class="text-teal">✓</span> Trámites simplificados</li>
+          <li class="flex gap-2"><span class="text-teal">✓</span> Ideal si facturas menos de $3.5M/año</li>
+          <li class="flex gap-2"><span class="text-text-muted">✗</span> No puedes deducir gastos</li>
+          <li class="flex gap-2"><span class="text-text-muted">✗</span> No puedes ser socio de una empresa</li>
+        </ul>
+      </div>
+      <div class="bg-white rounded-xl border border-border p-6">
+        <h3 class="text-lg font-bold text-navy">Honorarios (Régimen General)</h3>
+        <ul class="mt-4 space-y-2 text-sm text-text-muted">
+          <li class="flex gap-2"><span class="text-teal">✓</span> Puedes deducir gastos</li>
+          <li class="flex gap-2"><span class="text-teal">✓</span> Sin límite de ingresos</li>
+          <li class="flex gap-2"><span class="text-teal">✓</span> Puedes ser socio de empresas</li>
+          <li class="flex gap-2"><span class="text-text-muted">✗</span> ISR hasta 35%</li>
+          <li class="flex gap-2"><span class="text-text-muted">✗</span> Más obligaciones fiscales</li>
+        </ul>
+      </div>
+    </div>
+    <p class="mt-6 text-sm text-text-muted">¿No sabes cuál es mejor para ti? <a href={`https://wa.me/${whatsapp}?text=${encodeURIComponent('Hola, soy freelancer y no sé si me conviene RESICO o Honorarios')}`} class="text-teal font-semibold hover:underline">Pregúntanos por WhatsApp</a> y te orientamos gratis.</p>
+  </div>
+</section>
+
+<section class="py-16">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-2xl font-bold text-navy">Deducciones comunes para freelancers</h2>
+    <p class="mt-2 text-text-muted">Si estás en régimen de Honorarios, estos gastos pueden reducir tus impuestos:</p>
+    <div class="mt-8 grid md:grid-cols-2 gap-4">
+      {[
+        { t: 'Equipo de cómputo', d: 'Laptop, monitor, teclado, mouse. Todo lo que uses para trabajar.' },
+        { t: 'Software y suscripciones', d: 'Adobe, Figma, hosting, dominio, herramientas de desarrollo.' },
+        { t: 'Internet y teléfono', d: 'La proporción que uses para trabajar es deducible.' },
+        { t: 'Coworking y oficina', d: 'Renta de espacio de trabajo, incluyendo cafeterías con factura.' },
+        { t: 'Capacitación', d: 'Cursos, talleres, certificaciones relacionadas con tu actividad.' },
+        { t: 'Transporte', d: 'Gasolina, estacionamiento, peajes cuando son para visitar clientes.' },
+      ].map(item => (
+        <div class="flex gap-3 p-4 rounded-lg bg-surface border border-border">
+          <span class="text-teal mt-0.5">✓</span>
+          <div>
+            <h3 class="font-bold text-navy text-sm">{item.t}</h3>
+            <p class="mt-1 text-xs text-text-muted">{item.d}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="py-16 bg-surface">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-2xl font-bold text-navy">¿Qué incluye nuestro servicio?</h2>
+    <div class="mt-8 grid md:grid-cols-2 gap-4">
+      {[
+        { t: 'Declaraciones mensuales', d: 'ISR e IVA presentados antes de la fecha límite, cada mes.' },
+        { t: 'Declaración anual', d: 'Incluida. Calculamos deducciones personales para maximizar tu devolución.' },
+        { t: 'Facturación CFDI 4.0', d: 'Emite facturas ilimitadas a tus clientes desde nuestro sistema.' },
+        { t: 'Asesoría por WhatsApp', d: '¿Un cliente te pide factura y no sabes cómo? Te ayudamos en el momento.' },
+        { t: 'Optimización fiscal', d: 'Te decimos si te conviene más RESICO o Honorarios según tus ingresos reales.' },
+        { t: 'Alertas de vencimiento', d: 'Te avisamos antes de cada fecha límite. Cero multas por olvido.' },
+      ].map(item => (
+        <div class="flex gap-3 p-4 rounded-lg bg-white border border-border">
+          <span class="text-teal mt-0.5">✓</span>
+          <div>
+            <h3 class="font-bold text-navy text-sm">{item.t}</h3>
+            <p class="mt-1 text-xs text-text-muted">{item.d}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="py-16">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-2xl font-bold text-navy">Preguntas frecuentes — Freelancers</h2>
+    <div class="mt-8 space-y-4">
+      {[
+        { q: '¿Necesito darme de alta en el SAT si soy freelancer?', a: 'Sí. Si cobras por tus servicios profesionales necesitas estar dado de alta y emitir facturas (CFDI). Nosotros te ayudamos con el alta si aún no la tienes.' },
+        { q: '¿Qué pasa si cobro en dólares?', a: 'Debes declarar tus ingresos en pesos mexicanos al tipo de cambio del día que recibiste el pago. Nosotros hacemos la conversión y presentamos todo correctamente.' },
+        { q: '¿Puedo facturar si trabajo desde casa?', a: 'Sí. Tu domicilio fiscal puede ser tu casa. No necesitas oficina para emitir facturas.' },
+        { q: '¿Me conviene RESICO si facturo a empresas?', a: 'Generalmente sí, porque la tasa de ISR es mucho menor (1-2.5% vs hasta 35%). Sin embargo, en RESICO no puedes deducir gastos. Si tienes gastos altos, Honorarios podría convenir más.' },
+      ].map(item => (
+        <details class="group bg-white rounded-xl border border-border p-5">
+          <summary class="font-bold text-navy cursor-pointer flex justify-between items-center">
+            {item.q}
+            <span class="text-teal group-open:rotate-45 transition-transform text-xl">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-text-muted">{item.a}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="py-16 bg-navy text-white text-center">
+  <div class="max-w-2xl mx-auto px-4">
+    <h2 class="text-3xl font-extrabold">Tú haces lo que amas. Nosotros hacemos tus impuestos.</h2>
+    <p class="mt-4 text-white/60">$350/mes · Todo incluido · Sin contratos</p>
+    <a href="/registro" class="mt-8 inline-flex items-center justify-center px-8 py-4 bg-teal text-white font-bold rounded-lg hover:bg-teal-dark transition-colors text-lg">
+      Empieza tu diagnóstico gratis
+    </a>
+  </div>
+</section>
+
+</Layout>

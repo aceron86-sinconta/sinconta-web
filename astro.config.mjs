@@ -6,6 +6,7 @@ export default defineConfig({
   site: 'https://sinconta.com',
   integrations: [sitemap()],
   vite: {
-    plugins: [tailwindcss()]
+    plugins: [tailwindcss()],
+    cacheDir: process.env.TEMP ? `${process.env.TEMP}/vite-sinconta` : undefined
   }
 });

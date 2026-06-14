@@ -1,0 +1,126 @@
+---
+import Layout from '../layouts/Layout.astro';
+const whatsapp = '5215586879082';
+---
+
+<Layout
+  title="Preguntas Frecuentes | SinConta — Todo sobre nuestro servicio"
+  description="Respuestas a las preguntas más comunes sobre el servicio de contabilidad de SinConta. Precios, qué incluye, cómo funciona y más."
+  canonical="/faq"
+>
+
+<section class="py-16 md:py-24 bg-gradient-to-b from-surface to-white">
+  <div class="max-w-4xl mx-auto px-4">
+    <p class="text-teal font-semibold text-sm uppercase tracking-wide mb-3">Preguntas frecuentes</p>
+    <h1 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-navy leading-tight">
+      Todo lo que necesitas<br><span class="text-teal">saber</span>
+    </h1>
+    <p class="mt-4 text-lg text-text-muted max-w-2xl">
+      Si no encuentras tu respuesta aquí, escríbenos por WhatsApp y te respondemos en el día.
+    </p>
+  </div>
+</section>
+
+<section class="py-16">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-xl font-bold text-navy mb-6">Sobre el servicio</h2>
+    <div class="space-y-4">
+      {[
+        { q: '¿Qué es SinConta?', a: 'SinConta es un servicio de contabilidad en línea para personas físicas y morales en México. Combinamos tecnología con contadores reales para que cumplas con el SAT sin complicaciones. Todo se maneja por WhatsApp y nuestra plataforma digital.' },
+        { q: '¿Cómo funciona el servicio?', a: 'Te registras, hacemos un diagnóstico fiscal gratuito de tu situación, y empezamos a llevar tu contabilidad. Cada mes presentamos tus declaraciones automáticamente. Si tienes dudas, nos escribes por WhatsApp y te respondemos en el día.' },
+        { q: '¿Quién hace mis declaraciones? ¿Es un robot?', a: 'No. Usamos herramientas de automatización para ser más eficientes, pero cada declaración es revisada y presentada por un contador real con cédula profesional. La IA nos ayuda a detectar errores y oportunidades, no reemplaza al humano.' },
+        { q: '¿En qué horario pueden atenderme?', a: 'Respondemos por WhatsApp de lunes a viernes de 9am a 7pm, y sábados de 10am a 2pm. Fuera de horario puedes dejarnos mensaje y te contestamos al siguiente día hábil.' },
+      ].map(item => (
+        <details class="group bg-white rounded-xl border border-border p-5">
+          <summary class="font-bold text-navy cursor-pointer flex justify-between items-center">
+            {item.q}
+            <span class="text-teal group-open:rotate-45 transition-transform text-xl">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-text-muted">{item.a}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="py-16 bg-surface">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-xl font-bold text-navy mb-6">Precios y pagos</h2>
+    <div class="space-y-4">
+      {[
+        { q: '¿Cuánto cuesta el servicio?', a: 'Para personas físicas: $350/mes + IVA. Todo incluido. Para personas morales (empresas): desde $2,500/mes + IVA, con cotización personalizada según el volumen de operaciones y número de empleados.' },
+        { q: '¿Hay contrato de permanencia?', a: 'No. Puedes cancelar cuando quieras. Si decides irte, te entregamos toda tu información contable sin costo adicional.' },
+        { q: '¿La declaración anual tiene costo extra?', a: 'No. La declaración anual está incluida en tu mensualidad sin ningún cargo adicional.' },
+        { q: '¿Qué métodos de pago aceptan?', a: 'Transferencia bancaria, tarjeta de débito o crédito, y domiciliación (cargo automático mensual). Emitimos factura CFDI por nuestro servicio.' },
+      ].map(item => (
+        <details class="group bg-white rounded-xl border border-border p-5">
+          <summary class="font-bold text-navy cursor-pointer flex justify-between items-center">
+            {item.q}
+            <span class="text-teal group-open:rotate-45 transition-transform text-xl">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-text-muted">{item.a}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="py-16">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-xl font-bold text-navy mb-6">Sobre impuestos y el SAT</h2>
+    <div class="space-y-4">
+      {[
+        { q: '¿Qué pasa si tengo meses sin declarar?', a: 'Podemos regularizarte. Presentamos todas las declaraciones pendientes y buscamos reducir multas y recargos. Mientras más pronto lo hagas, menores serán las consecuencias. Visita nuestra página de <a href="/regularizacion" class="text-teal font-semibold hover:underline">regularización fiscal</a> para más información.' },
+        { q: '¿Qué régimen fiscal me conviene?', a: 'Depende de tus ingresos, gastos y actividad. En general: si eres persona física con ingresos menores a $3.5M/año, RESICO es ideal por su tasa baja (1-2.5%). Si tienes gastos altos deducibles o empleados, Actividad Empresarial puede ser mejor. Nosotros te orientamos gratis.' },
+        { q: '¿Me pueden ayudar si soy conductor de Uber/Didi?', a: 'Sí. Tenemos un servicio especializado para conductores y repartidores de plataformas digitales. Las plataformas ya reportan tus ingresos al SAT, así que es importante que declares. Más info en nuestra página de <a href="/plataformas-digitales" class="text-teal font-semibold hover:underline">plataformas digitales</a>.' },
+        { q: '¿Puedo tener saldo a favor?', a: 'Sí. Si las retenciones que te hicieron (ya sea por plataformas, por tu patrón, o por clientes) son mayores a lo que debías pagar, puedes tener saldo a favor en tu declaración anual. Nosotros lo calculamos y te ayudamos a solicitar la devolución.' },
+      ].map(item => (
+        <details class="group bg-white rounded-xl border border-border p-5">
+          <summary class="font-bold text-navy cursor-pointer flex justify-between items-center">
+            {item.q}
+            <span class="text-teal group-open:rotate-45 transition-transform text-xl">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-text-muted" set:html={item.a}></p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="py-16 bg-surface">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-xl font-bold text-navy mb-6">Sobre la plataforma</h2>
+    <div class="space-y-4">
+      {[
+        { q: '¿Necesito instalar algo?', a: 'No. Todo funciona desde el navegador y por WhatsApp. No necesitas descargar ninguna aplicación.' },
+        { q: '¿Mis datos están seguros?', a: 'Sí. Usamos cifrado de extremo a extremo y seguimos las mejores prácticas de seguridad de datos. Nunca compartimos tu información con terceros.' },
+        { q: '¿Qué necesito para empezar?', a: 'Solo necesitas tu RFC, tu contraseña del SAT (o e.firma) y acceso a tu buzón tributario. Si no tienes alguno de estos, te ayudamos a obtenerlo.' },
+      ].map(item => (
+        <details class="group bg-white rounded-xl border border-border p-5">
+          <summary class="font-bold text-navy cursor-pointer flex justify-between items-center">
+            {item.q}
+            <span class="text-teal group-open:rotate-45 transition-transform text-xl">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-text-muted">{item.a}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="py-16 bg-navy text-white text-center">
+  <div class="max-w-2xl mx-auto px-4">
+    <h2 class="text-3xl font-extrabold">¿Tienes otra pregunta?</h2>
+    <p class="mt-4 text-white/60">Escríbenos por WhatsApp y te respondemos en el día.</p>
+    <div class="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
+      <a href={`https://wa.me/${whatsapp}?text=${encodeURIComponent('Hola, tengo una pregunta sobre el servicio de SinConta')}`} class="inline-flex items-center justify-center px-8 py-4 bg-whatsapp text-white font-bold rounded-lg hover:opacity-90 transition-opacity text-lg">
+        Preguntar por WhatsApp
+      </a>
+      <a href="/registro" class="inline-flex items-center justify-center px-8 py-4 border border-white/20 text-white font-semibold rounded-lg hover:bg-white/10 transition-colors text-lg">
+        Registrarme gratis
+      </a>
+    </div>
+  </div>
+</section>
+
+</Layout>
