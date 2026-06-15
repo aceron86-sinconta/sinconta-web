@@ -2,10 +2,10 @@
 import Layout from '../layouts/Layout.astro';
 const whatsapp = '5215586879082';
 const audiences = [
-  { icon: '💻', label: 'Freelancers', desc: 'Diseñadores, programadores, consultores' },
-  { icon: '🚗', label: 'Plataformas', desc: 'Uber, Didi, Rappi, Mercado Libre' },
-  { icon: '🏪', label: 'Negocios', desc: 'Tiendas, restaurantes, servicios' },
-  { icon: '📋', label: 'Honorarios', desc: 'Médicos, abogados, contadores' },
+  { icon: '💻', label: 'Freelancers', desc: 'Diseñadores, programadores, consultores', badge: '$350/mes' },
+  { icon: '🚗', label: 'Plataformas', desc: 'Uber, Didi, Rappi, Mercado Libre', badge: 'Automático' },
+  { icon: '🏪', label: 'Negocios', desc: 'Tiendas, restaurantes, servicios', badge: 'WhatsApp' },
+  { icon: '📋', label: 'Honorarios', desc: 'Médicos, abogados, contadores', badge: 'Incluido' },
 ];
 const steps = [
   { n: '1', t: 'Regístrate', d: 'Solo tu RFC y contraseña SAT. 2 minutos, sin papeleo.' },
@@ -36,44 +36,49 @@ const problemas = [
   canonical="/"
 >
 
-<!-- HERO -->
-<section class="relative bg-gradient-to-br from-navy via-navy-light to-navy overflow-hidden">
-  <div class="absolute inset-0 opacity-10">
-    <div class="absolute top-20 right-20 w-72 h-72 bg-teal rounded-full blur-3xl"></div>
-    <div class="absolute bottom-10 left-10 w-96 h-96 bg-teal rounded-full blur-3xl"></div>
-  </div>
-  <div class="relative max-w-6xl mx-auto px-4 py-20 md:py-28">
+<!-- HERO — fondo claro -->
+<section class="section-padding bg-gradient-to-b from-surface to-surface-alt">
+  <div class="max-w-6xl mx-auto px-4">
     <div class="max-w-2xl">
-      <p class="text-teal font-semibold text-sm tracking-wide uppercase mb-4">Contabilidad en línea para personas físicas</p>
-      <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight">
-        Tu contador personal<br><span class="text-teal">por $350/mes</span>
+      <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-secondary/30 text-secondary text-sm font-medium mb-6">
+        <span>4.8/5</span>
+        <span class="text-secondary/40">•</span>
+        <span>+1,000 contribuyentes</span>
+      </div>
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-primary leading-tight">
+        Tu contador personal<br><span class="text-secondary">por $350/mes</span>
       </h1>
-      <p class="mt-6 text-lg text-white/70 max-w-lg">
+      <p class="mt-6 text-lg text-text-muted max-w-lg">
         Presentamos tus declaraciones del SAT, te facturamos y te asesoramos por WhatsApp. Contadores reales respaldados por inteligencia artificial.
       </p>
+      <div class="mt-4 flex flex-wrap gap-4 text-sm text-text-muted">
+        <span class="flex items-center gap-1.5"><span class="w-5 h-5 rounded-full bg-secondary/10 text-secondary flex items-center justify-center text-xs">✓</span> Sin contratos</span>
+        <span class="flex items-center gap-1.5"><span class="w-5 h-5 rounded-full bg-secondary/10 text-secondary flex items-center justify-center text-xs">✓</span> Cancela cuando quieras</span>
+        <span class="flex items-center gap-1.5"><span class="w-5 h-5 rounded-full bg-secondary/10 text-secondary flex items-center justify-center text-xs">✓</span> IVA incluido</span>
+      </div>
       <div class="mt-8 flex flex-col sm:flex-row gap-3">
-        <a href="/registro" class="inline-flex items-center justify-center px-6 py-3.5 bg-teal text-white font-bold rounded-lg hover:bg-teal-dark transition-colors">
-          Empieza tu diagnóstico gratis
+        <a href="/registro" class="inline-flex items-center justify-center px-6 py-3.5 bg-primary text-white font-bold rounded-xl hover:opacity-90 transition-all shadow-sm">
+          Comienza gratis →
         </a>
-        <a href={`https://wa.me/${whatsapp}?text=${encodeURIComponent('Hola, me interesa conocer SinConta')}`} class="inline-flex items-center justify-center px-6 py-3.5 border border-white/30 text-white font-semibold rounded-lg hover:bg-white/10 transition-colors">
+        <a href={`https://wa.me/${whatsapp}?text=${encodeURIComponent('Hola, me interesa conocer SinConta')}`} class="inline-flex items-center justify-center px-6 py-3.5 border border-border text-primary font-semibold rounded-xl hover:bg-white transition-colors">
           Hablar por WhatsApp
         </a>
       </div>
-      <p class="mt-4 text-xs text-white/40">Sin contratos · Cancela cuando quieras · IVA incluido</p>
     </div>
   </div>
 </section>
 
-<!-- PARA QUIÉN -->
-<section class="py-16 bg-surface">
+<!-- PARA QUIÉN — glass cards con badges -->
+<section class="section-padding">
   <div class="max-w-6xl mx-auto px-4">
-    <p class="text-center text-sm font-semibold text-teal uppercase tracking-wide mb-2">¿Para quién es SinConta?</p>
-    <h2 class="text-center text-2xl md:text-3xl font-bold text-navy">Si tú generas ingresos, nosotros nos encargamos de tus impuestos</h2>
+    <p class="text-center text-sm font-semibold text-secondary uppercase tracking-wide mb-2">¿Para quién es SinConta?</p>
+    <h2 class="text-center text-2xl md:text-3xl font-bold text-primary">Si tú generas ingresos, nosotros nos encargamos de tus impuestos</h2>
     <div class="mt-10 grid grid-cols-2 md:grid-cols-4 gap-4">
       {audiences.map(a => (
-        <div class="bg-white rounded-xl p-5 text-center border border-border hover:border-teal/30 transition-colors">
-          <span class="text-3xl">{a.icon}</span>
-          <h3 class="mt-2 font-bold text-navy">{a.label}</h3>
+        <div class="glass-card p-5 text-center">
+          <div class="w-12 h-12 rounded-xl bg-secondary/10 flex items-center justify-center mx-auto text-2xl">{a.icon}</div>
+          <span class="inline-block mt-3 text-xs font-semibold text-secondary bg-secondary/10 px-2 py-0.5 rounded-full">{a.badge}</span>
+          <h3 class="mt-2 font-bold text-primary">{a.label}</h3>
           <p class="mt-1 text-xs text-text-muted">{a.desc}</p>
         </div>
       ))}
@@ -81,41 +86,41 @@ const problemas = [
   </div>
 </section>
 
-<!-- POR QUÉ -->
-<section class="py-16">
+<!-- POR QUÉ — glass cards -->
+<section class="section-padding bg-white">
   <div class="max-w-6xl mx-auto px-4">
-    <h2 class="text-center text-2xl md:text-3xl font-bold text-navy">¿Por qué elegirnos?</h2>
+    <h2 class="text-center text-2xl md:text-3xl font-bold text-primary">¿Por qué elegirnos?</h2>
     <p class="text-center mt-2 text-text-muted max-w-xl mx-auto">Combinamos tecnología con contadores reales para darte el mejor servicio al mejor precio.</p>
     <div class="mt-10 grid md:grid-cols-3 gap-6">
-      <div class="p-6 rounded-xl bg-surface border border-border">
-        <div class="w-10 h-10 rounded-lg bg-teal/10 flex items-center justify-center text-teal font-bold text-lg">$</div>
-        <h3 class="mt-4 font-bold text-lg text-navy">El más accesible</h3>
+      <div class="glass-card p-6">
+        <div class="w-12 h-12 rounded-xl bg-secondary/10 flex items-center justify-center text-secondary font-bold text-lg">$</div>
+        <h3 class="mt-4 font-bold text-lg text-primary">El más accesible</h3>
         <p class="mt-2 text-sm text-text-muted">$350/mes vs $749+ de otros servicios similares. Mismo nivel de servicio, precio justo para tu bolsillo.</p>
       </div>
-      <div class="p-6 rounded-xl bg-surface border border-border">
-        <div class="w-10 h-10 rounded-lg bg-teal/10 flex items-center justify-center text-teal text-xl">💬</div>
-        <h3 class="mt-4 font-bold text-lg text-navy">WhatsApp directo con tu contador</h3>
+      <div class="glass-card p-6">
+        <div class="w-12 h-12 rounded-xl bg-secondary/10 flex items-center justify-center text-2xl">💬</div>
+        <h3 class="mt-4 font-bold text-lg text-primary">WhatsApp directo con tu contador</h3>
         <p class="mt-2 text-sm text-text-muted">Nada de tickets ni correos. Le escribes a TU contador asignado y te responde en minutos, no en días.</p>
       </div>
-      <div class="p-6 rounded-xl bg-surface border border-border">
-        <div class="w-10 h-10 rounded-lg bg-teal/10 flex items-center justify-center text-teal text-xl">🤖</div>
-        <h3 class="mt-4 font-bold text-lg text-navy">Potenciado por IA</h3>
+      <div class="glass-card p-6">
+        <div class="w-12 h-12 rounded-xl bg-secondary/10 flex items-center justify-center text-2xl">🤖</div>
+        <h3 class="mt-4 font-bold text-lg text-primary">Potenciado por IA</h3>
         <p class="mt-2 text-sm text-text-muted">Clasifica tus facturas, detecta deducciones que no sabías que tenías y te alerta antes de cada vencimiento.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- CÓMO FUNCIONA -->
-<section class="py-16 bg-surface">
+<!-- CÓMO FUNCIONA — numbered steps with glass cards -->
+<section class="section-padding">
   <div class="max-w-6xl mx-auto px-4">
-    <h2 class="text-center text-2xl md:text-3xl font-bold text-navy">Cómo funciona</h2>
+    <h2 class="text-center text-2xl md:text-3xl font-bold text-primary">Cómo funciona</h2>
     <p class="text-center mt-2 text-text-muted">En 4 pasos, olvídate del estrés fiscal</p>
     <div class="mt-10 grid md:grid-cols-4 gap-6">
       {steps.map(s => (
-        <div class="relative bg-white rounded-xl p-6 border border-border">
-          <span class="absolute -top-3 -left-2 w-8 h-8 rounded-full bg-teal text-white text-sm font-bold flex items-center justify-center">{s.n}</span>
-          <h3 class="mt-2 font-bold text-navy">{s.t}</h3>
+        <div class="glass-card relative p-6">
+          <span class="absolute -top-3 -left-2 w-8 h-8 rounded-full bg-primary text-white text-sm font-bold flex items-center justify-center">{s.n}</span>
+          <h3 class="mt-2 font-bold text-primary">{s.t}</h3>
           <p class="mt-2 text-sm text-text-muted">{s.d}</p>
         </div>
       ))}
@@ -123,66 +128,68 @@ const problemas = [
   </div>
 </section>
 
-<!-- PRECIOS -->
-<section class="py-16" id="precios">
+<!-- PRECIOS — glass card with teal border -->
+<section class="section-padding bg-white" id="precios">
   <div class="max-w-3xl mx-auto px-4">
-    <h2 class="text-center text-2xl md:text-3xl font-bold text-navy">Un precio simple</h2>
+    <h2 class="text-center text-2xl md:text-3xl font-bold text-primary">Un precio simple</h2>
     <p class="text-center mt-2 text-text-muted">Todo incluido. Sin letras chiquitas.</p>
-    <div class="mt-8 bg-white rounded-2xl border-2 border-teal p-8 relative">
-      <span class="absolute -top-3 left-6 bg-teal text-white text-xs font-bold px-3 py-1 rounded-full">Todo incluido</span>
+    <div class="mt-8 glass-card border-2 !border-secondary p-8 relative">
+      <span class="absolute -top-3 left-6 bg-secondary text-white text-xs font-bold px-3 py-1 rounded-full">Todo incluido</span>
       <div class="flex items-baseline gap-1">
-        <span class="text-4xl font-extrabold text-navy">$350</span>
+        <span class="text-4xl font-extrabold text-primary">$350</span>
         <span class="text-text-muted">/mes</span>
       </div>
       <p class="text-sm text-text-muted mt-1">IVA incluido · Cancela cuando quieras</p>
       <ul class="mt-6 space-y-3">
         {features.map(f => (
           <li class="flex items-start gap-2 text-sm">
-            <span class="text-teal mt-0.5">✓</span>
+            <span class="text-secondary mt-0.5">✓</span>
             <span>{f}</span>
           </li>
         ))}
       </ul>
-      <a href="/registro" class="mt-8 w-full inline-flex items-center justify-center px-6 py-3.5 bg-teal text-white font-bold rounded-lg hover:bg-teal-dark transition-colors">
+      <a href="/registro" class="mt-8 w-full inline-flex items-center justify-center px-6 py-3.5 bg-secondary text-white font-bold rounded-xl hover:opacity-90 transition-all shadow-sm">
         Empieza tu diagnóstico gratis
       </a>
     </div>
     <p class="text-center mt-6 text-sm text-text-muted">
       ¿Necesitas regularización o un plan empresarial?
-      <a href={`https://wa.me/${whatsapp}?text=${encodeURIComponent('Hola, necesito una cotización especial')}`} class="text-teal font-semibold hover:underline">Escríbenos</a>
+      <a href={`https://wa.me/${whatsapp}?text=${encodeURIComponent('Hola, necesito una cotización especial')}`} class="text-secondary font-semibold hover:underline">Escríbenos</a>
     </p>
   </div>
 </section>
 
-<!-- REGULARIZACIÓN -->
-<section class="py-16 bg-warning/5 border-y border-warning/20">
+<!-- REGULARIZACIÓN — dark bg with accent -->
+<section class="section-padding" style="background: linear-gradient(135deg, hsl(216 60% 8%) 0%, hsl(216 55% 12%) 100%);">
   <div class="max-w-4xl mx-auto px-4 md:flex md:items-center md:gap-10">
     <div class="md:flex-1">
-      <p class="text-warning font-semibold text-sm uppercase">¿Tienes atrasos con el SAT?</p>
-      <h2 class="mt-2 text-2xl md:text-3xl font-bold text-navy">Te ayudamos a regularizarte</h2>
-      <p class="mt-3 text-text-muted">No dejes que los problemas crezcan. Ponerte al corriente es más fácil y más barato de lo que piensas.</p>
+      <span class="inline-flex items-center gap-1.5 text-accent font-semibold text-sm uppercase bg-accent/10 px-3 py-1 rounded-full">
+        <span>⚠️</span> ¿Tienes atrasos con el SAT?
+      </span>
+      <h2 class="mt-4 text-2xl md:text-3xl font-bold text-white">Te ayudamos a regularizarte</h2>
+      <p class="mt-3 text-white/60">No dejes que los problemas crezcan. Ponerte al corriente es más fácil y más barato de lo que piensas.</p>
       <ul class="mt-4 space-y-2 text-sm">
         {problemas.map(p => (
-          <li class="flex items-center gap-2"><span class="text-warning">→</span><span>{p}</span></li>
+          <li class="flex items-center gap-2 text-white/80"><span class="w-5 h-5 rounded-full bg-secondary/20 text-secondary flex items-center justify-center text-xs">✓</span><span>{p}</span></li>
         ))}
       </ul>
     </div>
     <div class="mt-6 md:mt-0 md:flex-shrink-0">
-      <a href={`https://wa.me/${whatsapp}?text=${encodeURIComponent('Hola, necesito regularizar mi situación fiscal')}`} class="inline-flex items-center justify-center px-6 py-3.5 bg-warning text-white font-bold rounded-lg hover:opacity-90 transition-opacity w-full md:w-auto">
+      <a href={`https://wa.me/${whatsapp}?text=${encodeURIComponent('Hola, necesito regularizar mi situación fiscal')}`} class="inline-flex items-center justify-center px-6 py-3.5 bg-accent text-white font-bold rounded-xl hover:opacity-90 transition-opacity w-full md:w-auto shadow-sm">
         Quiero regularizarme →
       </a>
-      <p class="mt-2 text-xs text-text-muted text-center">Te contactamos en menos de 24 horas</p>
+      <p class="mt-2 text-xs text-white/40 text-center">Te contactamos en menos de 24 horas</p>
     </div>
   </div>
 </section>
 
 <!-- CTA FINAL -->
-<section class="py-20 bg-navy text-white text-center">
+<section class="section-padding bg-primary text-white text-center">
   <div class="max-w-2xl mx-auto px-4">
     <h2 class="text-3xl md:text-4xl font-extrabold">¿Listo para olvidarte del SAT?</h2>
     <p class="mt-4 text-white/60 text-lg">Únete a los profesionistas que disfrutan de impuestos simples por $350/mes</p>
     <div class="mt-8">
-      <a href="/registro" class="inline-flex items-center justify-center px-8 py-4 bg-teal text-white font-bold rounded-lg hover:bg-teal-dark transition-colors text-lg">
+      <a href="/registro" class="inline-flex items-center justify-center px-8 py-4 bg-secondary text-white font-bold rounded-xl hover:opacity-90 transition-all text-lg shadow-sm">
         Empieza tu diagnóstico gratis
       </a>
     </div>

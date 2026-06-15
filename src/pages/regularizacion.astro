@@ -9,29 +9,31 @@ const whatsapp = '5215586879082';
   canonical="/regularizacion"
 >
 
-<section class="py-16 md:py-24 bg-gradient-to-b from-warning/5 to-white">
+<section class="section-padding bg-gradient-to-b from-surface to-surface-alt">
   <div class="max-w-4xl mx-auto px-4">
-    <p class="text-warning font-semibold text-sm uppercase tracking-wide mb-3">No esperes más</p>
-    <h1 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-navy leading-tight">
-      ¿Atrasado con<br><span class="text-warning">el SAT?</span>
+    <span class="inline-flex items-center gap-1.5 text-accent font-semibold text-sm bg-accent/10 px-3 py-1 rounded-full mb-4">
+      <span>⚠️</span> No esperes más
+    </span>
+    <h1 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-primary leading-tight">
+      ¿Atrasado con<br><span class="text-accent">el SAT?</span>
     </h1>
     <p class="mt-4 text-lg text-text-muted max-w-2xl">
       No declarar no hace que el problema desaparezca — lo hace crecer. Multas, recargos, cartas invitación... mientras más tiempo pasa, más cuesta resolverlo. La buena noticia: tiene solución, y nosotros te ayudamos paso a paso.
     </p>
     <div class="mt-6 flex flex-col sm:flex-row gap-3">
-      <a href={`https://wa.me/${whatsapp}?text=${encodeURIComponent('Hola, tengo atrasos con el SAT y necesito regularizarme')}`} class="inline-flex items-center justify-center px-6 py-3.5 bg-warning text-white font-bold rounded-lg hover:opacity-90 transition-opacity">
+      <a href={`https://wa.me/${whatsapp}?text=${encodeURIComponent('Hola, tengo atrasos con el SAT y necesito regularizarme')}`} class="inline-flex items-center justify-center px-6 py-3.5 bg-accent text-white font-bold rounded-xl hover:opacity-90 transition-all shadow-sm">
         Hablar con un contador ahora
       </a>
-      <a href="/registro" class="inline-flex items-center justify-center px-6 py-3.5 border border-navy/20 text-navy font-semibold rounded-lg hover:bg-surface transition-colors">
+      <a href="/registro" class="inline-flex items-center justify-center px-6 py-3.5 border border-border text-primary font-semibold rounded-xl hover:bg-white transition-colors">
         Solicitar diagnóstico gratis
       </a>
     </div>
   </div>
 </section>
 
-<section class="py-16">
+<section class="section-padding bg-white">
   <div class="max-w-4xl mx-auto px-4">
-    <h2 class="text-2xl font-bold text-navy">¿En cuál de estas situaciones estás?</h2>
+    <h2 class="text-2xl font-bold text-primary">¿En cuál de estas situaciones estás?</h2>
     <div class="mt-8 grid md:grid-cols-2 gap-4">
       {[
         { t: 'Meses o años sin declarar', d: 'Dejaste de declarar y no sabes cómo ponerte al corriente. Nosotros presentamos todas las declaraciones pendientes y calculamos si debes algo o tienes saldo a favor.', icon: '📅' },
@@ -41,10 +43,10 @@ const whatsapp = '5215586879082';
         { t: 'Discrepancia fiscal', d: 'El SAT detectó que tus gastos no corresponden con tus ingresos declarados. Te ayudamos a preparar tu defensa con la documentación correcta.', icon: '⚖️' },
         { t: 'No tienes e.firma o CSD', d: 'Tu certificado venció o nunca lo sacaste. Te acompañamos en el proceso de renovación o primera emisión.', icon: '🔑' },
       ].map(item => (
-        <div class="flex gap-3 p-4 rounded-lg bg-surface border border-border">
+        <div class="glass-card flex gap-3 p-4">
           <span class="text-xl mt-0.5">{item.icon}</span>
           <div>
-            <h3 class="font-bold text-navy text-sm">{item.t}</h3>
+            <h3 class="font-bold text-primary text-sm">{item.t}</h3>
             <p class="mt-1 text-xs text-text-muted">{item.d}</p>
           </div>
         </div>
@@ -53,9 +55,9 @@ const whatsapp = '5215586879082';
   </div>
 </section>
 
-<section class="py-16 bg-surface">
+<section class="section-padding">
   <div class="max-w-4xl mx-auto px-4">
-    <h2 class="text-2xl font-bold text-navy">¿Cómo funciona la regularización?</h2>
+    <h2 class="text-2xl font-bold text-primary">¿Cómo funciona la regularización?</h2>
     <div class="mt-8 space-y-6">
       {[
         { step: '1', t: 'Diagnóstico gratuito', d: 'Revisamos tu situación fiscal actual: declaraciones pendientes, adeudos, estatus en el SAT. Sin costo y sin compromiso.' },
@@ -64,9 +66,9 @@ const whatsapp = '5215586879082';
         { step: '4', t: 'Contabilidad continua', d: 'Una vez regularizado, te llevamos la contabilidad mensual para que no vuelvas a atrasarte. Desde $350/mes.' },
       ].map(item => (
         <div class="flex gap-4">
-          <span class="flex-shrink-0 w-8 h-8 rounded-full bg-navy text-white flex items-center justify-center font-bold text-sm">{item.step}</span>
+          <span class="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold text-sm">{item.step}</span>
           <div>
-            <h3 class="font-bold text-navy">{item.t}</h3>
+            <h3 class="font-bold text-primary">{item.t}</h3>
             <p class="mt-1 text-sm text-text-muted">{item.d}</p>
           </div>
         </div>
@@ -75,9 +77,9 @@ const whatsapp = '5215586879082';
   </div>
 </section>
 
-<section class="py-16">
+<section class="section-padding bg-white">
   <div class="max-w-4xl mx-auto px-4">
-    <h2 class="text-2xl font-bold text-navy">Preguntas frecuentes — Regularización</h2>
+    <h2 class="text-2xl font-bold text-primary">Preguntas frecuentes — Regularización</h2>
     <div class="mt-8 space-y-4">
       {[
         { q: '¿Cuánto cuesta regularizarme?', a: 'Depende de cuántos meses o años tengas pendientes y de la complejidad de tu caso. El diagnóstico es gratuito y en él te damos una cotización exacta.' },
@@ -86,10 +88,10 @@ const whatsapp = '5215586879082';
         { q: '¿Qué es una carta invitación?', a: 'Es un aviso del SAT donde te notifican diferencias entre tus ingresos reportados por terceros y lo que tú declaraste. No es una multa todavía, pero si no la atiendes, puede convertirse en una.' },
         { q: '¿Cuánto tiempo toma regularizarme?', a: 'Casos sencillos (pocos meses sin declarar) se resuelven en 1-2 semanas. Casos más complejos con multas o cartas invitación pueden tomar 1-3 meses.' },
       ].map(item => (
-        <details class="group bg-white rounded-xl border border-border p-5">
-          <summary class="font-bold text-navy cursor-pointer flex justify-between items-center">
+        <details class="group glass-card p-5">
+          <summary class="font-bold text-primary cursor-pointer flex justify-between items-center">
             {item.q}
-            <span class="text-teal group-open:rotate-45 transition-transform text-xl">+</span>
+            <span class="text-secondary group-open:rotate-45 transition-transform text-xl">+</span>
           </summary>
           <p class="mt-3 text-sm text-text-muted">{item.a}</p>
         </details>
@@ -98,11 +100,11 @@ const whatsapp = '5215586879082';
   </div>
 </section>
 
-<section class="py-16 bg-navy text-white text-center">
+<section class="section-padding bg-primary text-white text-center">
   <div class="max-w-2xl mx-auto px-4">
     <h2 class="text-3xl font-extrabold">Cada día que pasa, el problema crece. Resuélvelo hoy.</h2>
     <p class="mt-4 text-white/60">Diagnóstico gratuito · Sin compromiso · Respuesta en el día</p>
-    <a href={`https://wa.me/${whatsapp}?text=${encodeURIComponent('Hola, tengo atrasos con el SAT y quiero regularizarme. ¿Me pueden ayudar?')}`} class="mt-8 inline-flex items-center justify-center px-8 py-4 bg-warning text-white font-bold rounded-lg hover:opacity-90 transition-opacity text-lg">
+    <a href={`https://wa.me/${whatsapp}?text=${encodeURIComponent('Hola, tengo atrasos con el SAT y quiero regularizarme. ¿Me pueden ayudar?')}`} class="mt-8 inline-flex items-center justify-center px-8 py-4 bg-accent text-white font-bold rounded-xl hover:opacity-90 transition-all text-lg shadow-sm">
       Hablar con un contador ahora
     </a>
   </div>

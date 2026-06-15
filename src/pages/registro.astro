@@ -8,60 +8,61 @@ import Layout from '../layouts/Layout.astro';
   canonical="/registro"
 >
 
-<section class="py-16 md:py-24">
+<section class="section-padding">
   <div class="max-w-lg mx-auto px-4">
     <div class="text-center mb-8">
-      <h1 class="text-3xl font-extrabold text-navy">Empieza tu diagnóstico gratis</h1>
+      <h1 class="text-3xl font-extrabold text-primary">Empieza tu diagnóstico gratis</h1>
       <p class="mt-2 text-text-muted">Solo necesitas tu RFC y contraseña del SAT. En 2 minutos estás listo.</p>
     </div>
 
-    <div class="bg-white rounded-2xl border border-border p-6 md:p-8 shadow-sm">
+    <div class="glass-card p-6 md:p-8 !border-border">
       <form id="registro-form" class="space-y-4">
         <div>
-          <label for="nombre" class="block text-sm font-medium text-navy mb-1">Nombre completo</label>
+          <label for="nombre" class="block text-sm font-medium text-primary mb-1">Nombre completo</label>
           <input type="text" id="nombre" name="nombre" required
-            class="w-full px-4 py-2.5 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-teal/50 focus:border-teal"
+            class="w-full px-4 py-2.5 border border-border rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary bg-white"
             placeholder="Tu nombre completo" />
         </div>
 
         <div>
-          <label for="email" class="block text-sm font-medium text-navy mb-1">Correo electrónico</label>
+          <label for="email" class="block text-sm font-medium text-primary mb-1">Correo electrónico</label>
           <input type="email" id="email" name="email" required
-            class="w-full px-4 py-2.5 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-teal/50 focus:border-teal"
+            class="w-full px-4 py-2.5 border border-border rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary bg-white"
             placeholder="tu@email.com" />
         </div>
 
         <div>
-          <label for="telefono" class="block text-sm font-medium text-navy mb-1">WhatsApp</label>
+          <label for="telefono" class="block text-sm font-medium text-primary mb-1">WhatsApp</label>
           <input type="tel" id="telefono" name="telefono" required
-            class="w-full px-4 py-2.5 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-teal/50 focus:border-teal"
+            class="w-full px-4 py-2.5 border border-border rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary bg-white"
             placeholder="55 1234 5678" />
         </div>
 
         <div>
-          <label for="rfc" class="block text-sm font-medium text-navy mb-1">RFC (si lo tienes)</label>
+          <label for="rfc" class="block text-sm font-medium text-primary mb-1">RFC (si lo tienes)</label>
           <input type="text" id="rfc" name="rfc" maxlength="13"
-            class="w-full px-4 py-2.5 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-teal/50 focus:border-teal uppercase"
+            class="w-full px-4 py-2.5 border border-border rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary bg-white uppercase"
             placeholder="XAXX010101000" />
           <p class="mt-1 text-xs text-text-muted">No te preocupes si no lo tienes a la mano, te ayudamos después</p>
         </div>
 
         <div>
-          <label for="regimen" class="block text-sm font-medium text-navy mb-1">¿En qué régimen estás?</label>
+          <label for="regimen" class="block text-sm font-medium text-primary mb-1">¿En qué régimen estás?</label>
           <select id="regimen" name="regimen"
-            class="w-full px-4 py-2.5 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-teal/50 focus:border-teal bg-white">
+            class="w-full px-4 py-2.5 border border-border rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary bg-white">
             <option value="">No sé / No estoy seguro</option>
             <option value="resico">RESICO</option>
             <option value="actividad-empresarial">Actividad Empresarial</option>
             <option value="honorarios">Honorarios</option>
             <option value="plataformas">Plataformas Digitales (Uber, ML, etc)</option>
             <option value="arrendamiento">Arrendamiento</option>
+            <option value="persona-moral">Persona Moral (Empresa)</option>
             <option value="no-dado-alta">No me he dado de alta</option>
           </select>
         </div>
 
         <button type="submit"
-          class="w-full py-3.5 bg-teal text-white font-bold rounded-lg hover:bg-teal-dark transition-colors text-center">
+          class="w-full py-3.5 bg-primary text-white font-bold rounded-xl hover:opacity-90 transition-all text-center shadow-sm">
           Solicitar diagnóstico gratis
         </button>
 
@@ -73,14 +74,14 @@ import Layout from '../layouts/Layout.astro';
 
       <div id="registro-success" class="hidden text-center py-8">
         <span class="text-4xl">✅</span>
-        <h3 class="mt-4 text-xl font-bold text-navy">¡Registro recibido!</h3>
+        <h3 class="mt-4 text-xl font-bold text-primary">¡Registro recibido!</h3>
         <p class="mt-2 text-text-muted">Te contactaremos por WhatsApp en las próximas horas para tu diagnóstico fiscal gratuito.</p>
       </div>
     </div>
 
     <div class="mt-8 text-center">
       <p class="text-sm text-text-muted">¿Prefieres hablar con alguien primero?</p>
-      <a href="https://wa.me/5215586879082?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20SinConta" class="inline-flex items-center gap-2 mt-2 text-sm font-semibold text-teal hover:underline">
+      <a href="https://wa.me/5215586879082?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20SinConta" class="inline-flex items-center gap-2 mt-2 text-sm font-semibold text-secondary hover:underline">
         💬 Escríbenos por WhatsApp
       </a>
     </div>
@@ -90,7 +91,6 @@ import Layout from '../layouts/Layout.astro';
 </Layout>
 
 <script>
-  // Form submission - sends to Google Sheet via Apps Script
   const form = document.getElementById('registro-form');
   const successDiv = document.getElementById('registro-success');
 
@@ -104,24 +104,14 @@ import Layout from '../layouts/Layout.astro';
     const data = new FormData(form);
 
     try {
-      // TODO: Replace with your Google Apps Script Web App URL
       const SHEET_URL = 'YOUR_GOOGLE_APPS_SCRIPT_URL';
-
-      await fetch(SHEET_URL, {
-        method: 'POST',
-        body: data,
-        mode: 'no-cors'
-      });
-
+      await fetch(SHEET_URL, { method: 'POST', body: data, mode: 'no-cors' });
       form.classList.add('hidden');
       successDiv?.classList.remove('hidden');
-
-      // Track conversion
       if (typeof gtag === 'function') {
         gtag('event', 'sign_up', { method: 'web_form' });
       }
     } catch (err) {
-      // Fallback: open WhatsApp with the data
       const nombre = data.get('nombre');
       const msg = `Hola, me quiero registrar en SinConta. Mi nombre es ${nombre}`;
       window.open(`https://wa.me/5215586879082?text=${encodeURIComponent(msg)}`, '_blank');
